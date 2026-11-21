@@ -26,20 +26,22 @@
 
 
 
-class Person():
-    def __init__(self,name,dd,mm,yyyy):
-        self.name = name
-        self.dob = self.Dob(dd,mm,yyyy)
+# class Person():
+#     def __init__(self,name,dd,mm,yyyy):
+#         self.name = name
+#         self.dob = self.Dob(dd,mm,yyyy)
 
-    def display(self):
-        print("Hai: ",self.name)
-        self.dob.dob()
+#     def display(self):
+#         print("Hai: ",self.name)
+#         self.dob.dob()
 
-    def Dob():
-        def __init__(self,dd,mm,yyyy):
-            self.dd=dd
-            self.mm = mm
-            self.yyyy = yyyy
+#     def Dob():
+#         def __init__(self,dd,mm,yyyy):
+#             self.dd=dd
+#             self.mm = mm
+#             self.yyyy = yyyy
 
-    # def dob(self):
-    #     print("your birth day is on {}/{}/{}",.format)
+#     # def dob(self):
+#     #     print("your birth day is on {}/{}/{}",.format)
+
+

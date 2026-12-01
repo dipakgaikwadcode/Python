@@ -111,40 +111,40 @@
 
 
 
-class Bank:
-    def __init__(self,bank_name,branch):
-        self.bank_name = bank_name
-        self.branch = branch
+# class Bank:
+#     def __init__(self,bank_name,branch):
+#         self.bank_name = bank_name
+#         self.branch = branch
 
-    def display_bank(self):
-        print("Bank name:",self.bank_name)
-        print("Branch:",self.branch)
+#     def display_bank(self):
+#         print("Bank name:",self.bank_name)
+#         print("Branch:",self.branch)
 
-class Account(Bank):
-    def __init__(self, bank_name, branch,acount_number,balance):
-        super().__init__(bank_name, branch)
-        self.acount_number =acount_number
-        self.balance = balance
+# class Account(Bank):
+#     def __init__(self, bank_name, branch,acount_number,balance):
+#         super().__init__(bank_name, branch)
+#         self.acount_number =acount_number
+#         self.balance = balance
 
 
-    def display_acount(self):
-        print("Acount number:",self.acount_number)
-        print("Balance:",self.balance)
-        self.balance = self.balance
+#     def display_acount(self):
+#         print("Acount number:",self.acount_number)
+#         print("Balance:",self.balance)
+#         self.balance = self.balance
 
-class SavingsAccount(Account):
-    def __init__(self, bank_name, branch, acount_number, balance,interest_rate):
-        super().__init__(bank_name, branch, acount_number, balance)
-        self.interest_rate = interest_rate
+# class SavingsAccount(Account):
+#     def __init__(self, bank_name, branch, acount_number, balance,interest_rate):
+#         super().__init__(bank_name, branch, acount_number, balance)
+#         self.interest_rate = interest_rate
 
-    def calculate_interest(self):
-            self.interest = (self.balance * self.interest_rate) / 100
+#     def calculate_interest(self):
+#             self.interest = (self.balance * self.interest_rate) / 100
 
-    def display_savings(self):
-        self.calculate_interest()
-        print("Interst rate:",self.interest_rate)
-        print("Calculated Interst:",self.interest)
-        self.display_acount()
+#     def display_savings(self):
+#         self.calculate_interest()
+#         print("Interst rate:",self.interest_rate)
+#         print("Calculated Interst:",self.interest)
+#         self.display_acount()
 
-v1 = SavingsAccount("SBI","belgaon",12345678,100000,5)
-v1.display_savings()
+# v1 = SavingsAccount("SBI","belgaon",12345678,100000,5)
+# v1.display_savings()

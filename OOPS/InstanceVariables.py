@@ -85,29 +85,29 @@
 
 #a.inside constructor and inside instance method
 
-# class Test:
-#     def __init__(self):
-#         self.a=10
+class Test:
+    def __init__(self):
+        self.a=10
 
-#     def m1(self):
-#         self.b=20
+    def m1(self):
+        self.b=20
 
-#     def add(self):
-#         print("sum=",self.a+self.b)
+    def add(self):
+        print("sum=",self.a+self.b)
 
 
 
-# t1=Test()
-# print("inst var:",t1.__dict__)
-# t1.m1()
-# print("inst var:",t1.__dict__)
-# t1.add()
+t1=Test()
+print("inst var:",t1.__dict__)
+t1.m1()
+print("inst var:",t1.__dict__)
+t1.add()
 
-# print("________________________")
-# t2=Test()
-# print("inst var:",t2.__dict__)
-# t2.m1()
-# print("inst var:",t2.__dict__)
+print("________________________")
+t2=Test()
+print("inst var:",t2.__dict__)
+t2.m1()
+print("inst var:",t2.__dict__)
 
 
 

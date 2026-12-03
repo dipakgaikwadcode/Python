@@ -78,23 +78,23 @@ print(current_thread().name)
 #
 # print("End of application")
 
-#3.without overriding run method
-# class Mythread(Thread):
-#     def show(self):
-#         for i in range(5):
-#             time.sleep(1)
-#             print("child thread")
-#
-# Mt=Mythread()
-# th1=Thread(target=Mt.show)
-# th1.start()
-#
-# for i in range(5):
-#         time.sleep(1)
-#         print("Main thread")
-#
-# print("End of application")
-#
+# 3.without overriding run method
+class Mythread(Thread):
+    def show(self):
+        for i in range(5):
+            time.sleep(1)
+            print("child thread")
+
+Mt=Mythread()
+th1=Thread(target=Mt.show)
+th1.start()
+
+for i in range(5):
+        time.sleep(1)
+        print("Main thread")
+
+print("End of application")
+
 
 #2.creating thread with extending thread class
 # class Mythread(Thread):

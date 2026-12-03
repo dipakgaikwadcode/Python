@@ -16,13 +16,18 @@
 
 import csv
 
-f = open("Students.txt","w")
-name = input("Enter name :")
-age = int(input("Enter your age: "))
-marks = int(input("Enter student marks: "))
+# f = open("Students.txt","w")
+# name = input("Enter name :")
+# age = int(input("Enter your age: "))
+# marks = int(input("Enter student marks: "))
 
-f.write(f"Name:{name},Age:{age},Marks:{marks}\n")
+# f.write(f"Name:{name},Age:{age},Marks:{marks}\n")
 
-f.close()
-print("Student data saved sucessfully!")
+# f.close()
+# print("Student data saved sucessfully!")
 
+
+
+f = open("demo.txt","r")
+data = f.read()
+print(data)
